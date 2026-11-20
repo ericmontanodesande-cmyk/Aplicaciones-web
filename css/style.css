@@ -1,0 +1,6 @@
+td,th {
+    border: 3px solid black;
+    text-align: center;
+}
+
+.bg-blanco { background-color: #ffffff;}
